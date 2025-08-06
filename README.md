@@ -55,8 +55,10 @@
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=MagedElias&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MagedElias&theme=tokyonight" alt="GitHub Streak" />
+  <br />
+ <img src="https://github-readme-activity-graph.vercel.app/graph?username=MagedElias&theme=tokyo-night" alt="GitHub Contribution Graph" />
 </p>
+
 
 ---
 
@@ -68,5 +70,4 @@
   <a href="https://github.com/MagedElias"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
-- ⚡ Fun fact: ...
--->
+
